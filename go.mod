@@ -4,7 +4,7 @@ go 1.27.2
 
 require (
 	github.com/NVIDIA/go-nvml v0.13.4-1
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/charmbracelet/x/ansi v0.11.10
 	github.com/lucasb-eyer/go-colorful v1.4.1
